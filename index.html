@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trisha Reddygari — Software Engineer</title>
+<meta name="description" content="Trisha Reddygari — Full-stack software engineer building AI agents and data-driven systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#top" class="nav-logo">TR</a>
+    <button id="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header id="top" class="hero">
+  <div class="hero-inner">
+    <p class="hero-eyebrow">Hi, I'm</p>
+    <h1>Trisha Reddygari</h1>
+    <p class="hero-role">Software Engineer building <span class="highlight">distributed systems</span> &amp; automation</p>
+    <p class="hero-sub">Software engineer with hands-on experience across backend microservices, distributed systems, and AI-assisted automation — from database internals in C++ to production RAG pipelines on AWS Bedrock.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn btn-primary">Get in touch</a>
+      <a href="#projects" class="btn btn-secondary">View projects</a>
+    </div>
+    <div class="hero-links">
+      <a href="https://github.com/TrishaReddygari" target="_blank" rel="noopener">GitHub</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://linkedin.com/in/trisha123" target="_blank" rel="noopener">LinkedIn</a>
+      <span aria-hidden="true">·</span>
+      <a href="mailto:trisha.reddygari@sjsu.edu">Email</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section id="about" class="section">
+  <div class="section-inner">
+    <h2 class="section-title"><span class="section-num">01</span> About</h2>
+    <p class="about-text">
+      Software Engineer with hands-on experience across <strong>backend microservices</strong>,
+      <strong>distributed systems</strong>, and <strong>AI-assisted automation</strong> — from
+      building a relational database engine and OS kernel from scratch, to shipping production
+      RAG pipelines on Amazon Bedrock. Comfortable on Linux, with Git, CI/CD, and shell scripting
+      as part of the daily workflow, and real production-ownership experience through on-call
+      rotations. Defaults to AI-assisted development (Claude Code) to move fast while applying
+      judgment on what to verify before shipping.
+    </p>
+    <div class="about-facts">
+      <div class="fact"><span class="fact-num">2+</span><span class="fact-label">Years professional experience</span></div>
+      <div class="fact"><span class="fact-num">99.9%</span><span class="fact-label">Uptime on event-driven services</span></div>
+      <div class="fact"><span class="fact-num">70%</span><span class="fact-label">Downtime reduction via automation</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="section alt">
+  <div class="section-inner">
+    <h2 class="section-title"><span class="section-num">02</span> Experience</h2>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-header">
+          <h3>Software Development Engineer Intern</h3>
+          <span class="timeline-date">May 2025 — Aug 2025</span>
+        </div>
+        <p class="timeline-org">Amazon, Bellevue, WA</p>
+        <ul>
+          <li>Built an agentic incident-triage system on Amazon Bedrock using a two-stage RAG pipeline over 12,000+ historical tickets and 300+ runbooks, cutting triage time from 40+ minutes to under one minute.</li>
+          <li>Designed the retrieval layer to embed and index the ticket and runbook corpus, tuning ranking across both stages to surface the most relevant prior incidents and remediation steps.</li>
+          <li>Implemented the analysis dashboard in Rust (Leptos/WASM) and JavaScript/TypeScript to surface incident lifecycle data, reducing resolution time for on-call engineers.</li>
+          <li>Used Git and CI/CD (GitHub Actions) to automate build, test, and deploy on Linux-based infrastructure, shipping and monitoring the automation in production.</li>
+          <li>Diagnosed a production misclassification issue via shell-driven log and metrics analysis, fixing the root cause to prevent repeat manual intervention.</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-header">
+          <h3>Software Engineer 2</h3>
+          <span class="timeline-date">Jan 2022 — Jul 2024</span>
+        </div>
+        <p class="timeline-org">Accenture, Hyderabad, India</p>
+        <ul>
+          <li>Built backend microservices for banking and payments platforms in Java and Spring Boot, authoring design docs and API specifications and driving design reviews with product, QA, and DevOps.</li>
+          <li>Designed event-driven services over Kafka, sustaining 99.9% uptime across high-volume transaction workloads.</li>
+          <li>Built a sharded, multi-tenant data layer over PostgreSQL and Redis using consistent hashing and rate limiting, cutting p99 hot-partition latency from 600ms to 180ms under peak load.</li>
+          <li>Developed secure REST and gRPC services with OAuth 2.0 and JWT authentication for payment workflows, reducing transaction errors by 40%.</li>
+          <li>Built an alerting microservice with idempotent, retry-safe event handling on AWS SQS, SNS, and CloudWatch, reducing service downtime by 70%.</li>
+          <li>Deployed services on Kubernetes with autoscaling, service discovery, and health checks, and wrote JUnit/TestNG test suites to sustain zero-downtime releases and CI/CD quality.</li>
+          <li>Instrumented services with Prometheus, Grafana, and CloudWatch and joined the on-call rotation, triaging and resolving production incidents to improve mean time to recovery.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="section">
+  <div class="section-inner">
+    <h2 class="section-title"><span class="section-num">03</span> Projects</h2>
+
+    <div class="projects-grid">
+      <article class="project-card">
+        <div class="project-card-top">
+          <h3>Taco-DB</h3>
+        </div>
+        <p class="project-desc">Relational Database Engine in C++17</p>
+        <ul>
+          <li>Built the full storage stack of a relational database engine in C++17: a page-based buffer pool, heap-file storage manager, external merge sort, and a B-Tree index with bulk loading.</li>
+          <li>Implemented query operators executing over on-disk data structures, applying file and memory management for efficient I/O.</li>
+        </ul>
+        <div class="project-tags">
+          <span>C++17</span><span>Buffer Pool</span><span>B-Tree</span><span>Storage Engine</span>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card-top">
+          <h3>PINTOS</h3>
+        </div>
+        <p class="project-desc">Unix-Like Operating System Kernel in C</p>
+        <ul>
+          <li>Extended a Unix-like OS kernel in C and x86 assembly with priority donation, MLFQ scheduling, and synchronization primitives (locks, semaphores, condition variables).</li>
+          <li>Refactored 5K+ lines of kernel code and debugged race conditions and deadlocks with GDB, reaching 90%+ test coverage and 30% faster multithreaded performance.</li>
+        </ul>
+        <div class="project-tags">
+          <span>C</span><span>x86 Assembly</span><span>OS Kernel</span><span>GDB</span>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card-top">
+          <h3>GopherGauge</h3>
+        </div>
+        <p class="project-desc">Distributed Database Benchmarking Framework in Go</p>
+        <ul>
+          <li>Built a concurrent benchmarking framework in Go with goroutine pools and pluggable drivers (Cassandra, Redis, Etcd, CockroachDB), scaling to 50 nodes and 100k requests at sub-10ms p95 latency.</li>
+          <li>Automated load generation and benchmarking on Linux, applying Git version control and reproducible builds throughout.</li>
+        </ul>
+        <div class="project-tags">
+          <span>Go</span><span>Goroutines</span><span>Cassandra</span><span>Distributed Systems</span>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card-top">
+          <h3>SEC Prospectus Retriever</h3>
+        </div>
+        <p class="project-desc">Automated Fund Data Retrieval System in Python</p>
+        <ul>
+          <li>Built an AI-assisted, automation-first retrieval system in Python using Claude Code as the primary development tool, fetching SEC prospectuses for mutual funds and ETFs from EDGAR filings with validation, retries, and fallback paths for edge cases.</li>
+          <li>Took the project from idea to a fully documented, working automation solo in a rapid 6–8 hour build, applying judgment on what to verify and rewrite from AI-generated code before shipping.</li>
+        </ul>
+        <div class="project-tags">
+          <span>Python</span><span>Claude Code</span><span>Data Validation</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="section alt">
+  <div class="section-inner">
+    <h2 class="section-title"><span class="section-num">04</span> Skills</h2>
+
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h3>Languages</h3>
+        <div class="chips">
+          <span>C++ (C++17)</span><span>Java</span><span>Python</span><span>Go</span><span>C</span><span>C#</span><span>Rust</span><span>JavaScript</span><span>TypeScript</span><span>R</span><span>PHP</span><span>SQL</span><span>Shell Scripting</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Web &amp; Frameworks</h3>
+        <div class="chips">
+          <span>React.js</span><span>Node.js</span><span>Next.js</span><span>Django</span><span>Flask</span><span>Redux</span><span>HTML/CSS</span><span>Bootstrap</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Backend &amp; Distributed Systems</h3>
+        <div class="chips">
+          <span>Microservices</span><span>REST / gRPC</span><span>Kafka</span><span>RabbitMQ</span><span>Event-Driven Architecture</span><span>Consistent Hashing</span><span>Sharding</span><span>Caching</span><span>Concurrency</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>AI &amp; Automation</h3>
+        <div class="chips">
+          <span>Amazon Bedrock</span><span>RAG</span><span>Agentic Workflows</span><span>Claude Code</span><span>AI-Assisted Development</span><span>Internal Tooling</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Databases</h3>
+        <div class="chips">
+          <span>PostgreSQL</span><span>MySQL</span><span>T-SQL</span><span>Redis</span><span>MongoDB</span><span>Neo4j</span><span>DynamoDB</span><span>Cassandra</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Cloud &amp; Infrastructure</h3>
+        <div class="chips">
+          <span>AWS (EC2, S3, Lambda, SQS, SNS, CloudWatch, Redshift)</span><span>Azure</span><span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>Jenkins</span><span>CI/CD</span><span>Linux</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Foundations &amp; Testing</h3>
+        <div class="chips">
+          <span>Data Structures</span><span>Algorithms</span><span>System Design</span><span>Operating Systems</span><span>Multithreading</span><span>Unit/Integration Testing</span><span>Debugging</span><span>Git</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education" class="section">
+  <div class="section-inner">
+    <h2 class="section-title"><span class="section-num">05</span> Education</h2>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-header">
+          <h3>San Jose State University</h3>
+          <span class="timeline-date">Aug 2024 — Jun 2026</span>
+        </div>
+        <p class="timeline-org">Master of Science, General Engineering (Concentration: AI and Cloud) · San Jose, CA</p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-header">
+          <h3>GITAM University, India</h3>
+        </div>
+        <p class="timeline-org">Bachelor of Technology, Computer Science and Engineering</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer id="contact" class="section footer">
+  <div class="section-inner">
+    <h2 class="section-title"><span class="section-num">06</span> Contact</h2>
+    <p class="contact-lede">Open to full-stack and AI engineering roles — always happy to talk about agents, systems, or interesting problems.</p>
+    <div class="contact-grid">
+      <a href="mailto:trisha.reddygari@sjsu.edu" class="contact-item">
+        <span class="contact-label">Email</span>
+        <span class="contact-value">trisha.reddygari@sjsu.edu</span>
+      </a>
+      <a href="tel:+16695885080" class="contact-item">
+        <span class="contact-label">Phone</span>
+        <span class="contact-value">(669) 588-5080</span>
+      </a>
+      <a href="https://github.com/TrishaReddygari" target="_blank" rel="noopener" class="contact-item">
+        <span class="contact-label">GitHub</span>
+        <span class="contact-value">github.com/TrishaReddygari</span>
+      </a>
+      <a href="https://linkedin.com/in/trisha123" target="_blank" rel="noopener" class="contact-item">
+        <span class="contact-label">LinkedIn</span>
+        <span class="contact-value">linkedin.com/in/trisha123</span>
+      </a>
+    </div>
+    <p class="footer-note">San Jose, CA · © <span id="year"></span> Trisha Reddygari</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
